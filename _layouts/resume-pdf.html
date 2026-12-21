@@ -40,15 +40,17 @@
         </div>
       </section>
 
-      {% assign projects = site.data['02_projects'] %}
+      {% assign experience = site.data['03_experience'] %}
       <section class="pdf-section">
-        <h2>{{ projects.subject }}</h2>
-        {% if projects.intro %}{{ projects.intro | markdownify }}{% endif %}
-        {% for entry in projects.contents %}
+        <h2>{{ experience.subject }}</h2>
+        {% for entry in experience.contents %}
           <article class="pdf-entry">
             <div class="pdf-entry-heading">
               <h3>{{ entry.title | markdownify | remove: '<p>' | remove: '</p>' }}</h3>
-              {% if entry.subtitle %}<p>{{ entry.subtitle | markdownify | remove: '<p>' | remove: '</p>' }}</p>{% endif %}
+              <p>
+                {% if entry.subtitle %}{{ entry.subtitle | markdownify | remove: '<p>' | remove: '</p>' }}{% endif %}
+                {% if entry.date %} · {{ entry.date }}{% endif %}
+              </p>
             </div>
             {% if entry.description %}
               <ul>
@@ -59,17 +61,15 @@
         {% endfor %}
       </section>
 
-      {% assign experience = site.data['03_experience'] %}
+      {% assign projects = site.data['02_projects'] %}
       <section class="pdf-section pdf-page-break">
-        <h2>{{ experience.subject }}</h2>
-        {% for entry in experience.contents %}
+        <h2>{{ projects.subject }}</h2>
+        {% if projects.intro %}{{ projects.intro | markdownify }}{% endif %}
+        {% for entry in projects.contents %}
           <article class="pdf-entry">
             <div class="pdf-entry-heading">
               <h3>{{ entry.title | markdownify | remove: '<p>' | remove: '</p>' }}</h3>
-              <p>
-                {% if entry.subtitle %}{{ entry.subtitle | markdownify | remove: '<p>' | remove: '</p>' }}{% endif %}
-                {% if entry.date %} · {{ entry.date }}{% endif %}
-              </p>
+              {% if entry.subtitle %}<p>{{ entry.subtitle | markdownify | remove: '<p>' | remove: '</p>' }}</p>{% endif %}
             </div>
             {% if entry.description %}
               <ul>
