@@ -10,6 +10,6 @@ permissions:
 jobs:
   quality:
     name: Site Quality
-    uses: zavestudios/platform-pipelines/.github/workflows/jekyll-quality.yml@c0aa80bb405fa24ede5ebcf1c40b0be90328386c
+    uses: zavestudios/platform-pipelines/.github/workflows/jekyll-quality.yml@6ed74c3c6e2bed81504d3e152ec2a3eab0be0fc6
     with:
       lychee_config_path: .github/lychee.toml
