@@ -12,18 +12,19 @@
       <header class="pdf-header">
         <div>
           <h1>{{ site.name }}</h1>
-          <p class="pdf-title">{{ site.job }}</p>
+          <p class="pdf-title">Engineer: DevSecOps | Cloud | Platform</p>
         </div>
         <ul class="pdf-contact">
           <li>{{ site.location }}</li>
+          <li><a href="{{ site.url }}">xavierlopez.me</a></li>
+          <li><a href="mailto:xavier@xavierlopez.me">xavier@xavierlopez.me</a></li>
           <li><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">linkedin.com/in/{{ site.linkedin_username }}</a></li>
           <li><a href="https://github.com/{{ site.github_username }}/">github.com/{{ site.github_username }}</a></li>
-          <li><a href="{{ site.zavestudios_url }}">zavestudios.com</a></li>
         </ul>
       </header>
 
       <section class="pdf-section pdf-summary">
-        <h2>Summary</h2>
+        <h2>Executive Summary</h2>
         {{ site.data.profile_header.resume_summary | markdownify }}
       </section>
 
@@ -85,6 +86,16 @@
         <h2>{{ education.subject }}</h2>
         <ul>
           {% for entry in education.contents %}
+            <li><strong>{{ entry.title }}</strong>{% if entry.subtitle %}, {{ entry.subtitle }}{% endif %}</li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      {% assign certs = site.data['05_certifications'] %}
+      <section class="pdf-section pdf-credentials">
+        <h2>{{ certs.subject }}</h2>
+        <ul>
+          {% for entry in certs.contents %}
             <li><strong>{{ entry.title }}</strong>{% if entry.subtitle %}, {{ entry.subtitle }}{% endif %}</li>
           {% endfor %}
         </ul>
