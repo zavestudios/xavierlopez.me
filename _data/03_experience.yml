@@ -1,40 +1,55 @@
-subject: "Experience"
-short_name: "Experience"
+subject: Experience
+short_name: Experience
 listing-order: 3
 contents:
-  - title: "SAIC"
-    subtitle: "Senior Platform Engineer to Senior (Lead) Cloud Engineer · Federal Defense Program"
-    date: "May 2026 – Present"
-    description:
-      - "Contain platform entropy by making [control-plane](/glossary/#control-plane) behavior more legible, maintainable, and supportable across cluster state, identity, network boundaries, policy controls, and cloud-broker access paths."
-      - "Own AWS Security Hub remediation paths by separating team-owned findings from managed baseline controls and driving remediation, suppression, or escalation through supportable ownership paths."
-      - "Work with cloud-broker teams and vendor support to turn access, certificate-trust, RBAC, and network-inspection requirements into deployable Kubernetes configuration, secrets, documented steps, and Flux GitOps scaffolding for the stabilized path."
-      - "Own the nested GovCloud platform path from AWS account infrastructure to EKS to Spectro Palette Vertex to Domino Data Lab, where each layer becomes the control surface for the next layer of self-hosted AI/ML training operations."
-      - "Coordinate vendor support and product engineering to resolve blockers across deployment artifacts, manifests, RBAC, values files, scripts, private ECR/S3 paths, and cloud-broker constraints."
-      - "Lead Bedrock Mantle service development for GovCloud model inference and daily team development use through Terraform provisioning, provider/model/agent configuration, cost awareness, documentation, and operational handoffs."
-  - title: "Raft, LLC"
-    subtitle: "Senior Platform / DevSecOps Engineer · Reston, VA"
-    date: "Jan 2024 – Nov 2025"
-    description:
-      - "Contributed to platform architecture for DoD ATO'd Big Bang environments supporting internal engineering teams and tenant workloads."
-      - "Rebuilt AMI workflows around AWS Image Builder so remediation became part of the image lifecycle instead of a separate cleanup path."
-      - "Built an approval pipeline for external images falling outside Iron Bank, with vulnerability scanning, cybersecurity review routing, internal registry promotion, audit-friendly handoffs, and notifications."
-      - "Led rootless build migration from Kaniko to Buildah and designed Terraform module boundaries and CI policy gates."
-  - title: "Charter Communications"
-    subtitle: "Configuration Management / Automation Consultant · Independent Consultant"
-    date: "Jan 2024 – Apr 2024"
-    description:
-      - "Translated legacy Chef configuration workflows into structured Ansible roles and playbooks for repeatable infrastructure operations."
-      - "Standardized inventory layering, service-state management, validation, and idempotence checks."
-  - title: "Insight Direct"
-    subtitle: "DevOps Engineer to SRE to Platform Lead · Chandler, AZ"
-    date: "Jul 2018 – May 2023"
-    description:
-      - "Led the application development team's Kubernetes strategy from research and decision framing through bare-metal kubeadm clusters and hybrid-cloud EKS delivery."
-      - "Built the team's first CI/CD pipelines and Kubernetes deployments, moving release work out of manual operations and into a repeatable delivery path."
-      - "Improved cloud cost profile through migration strategy, rightsizing, and operational cleanup."
-  - title: "Earlier engineering work"
-    subtitle: "Juniper Networks · Datalink · DST"
-    date: "2012 – 2018"
-    description:
-      - "Delivered network automation and customer training, introduced DevOps and configuration-management practices across .NET and Rails stacks, and began in data extraction and transformation workflows."
+- title: SAIC | Federal Defense Program
+  subtitle: Senior Platform Engineer to Senior (Lead) Cloud Engineer
+  date: May 2026 – Present
+  description:
+  - Own the nested GovCloud platform path — AWS account infrastructure to EKS to Spectro Cloud Palette Vertex to Domino Data Lab — where each layer becomes the control surface for the next, supporting self-hosted AI/ML training operations on Terraform/Terragrunt-provisioned infrastructure.
+  - Translate cloud-broker access, certificate-trust, RBAC, and network-inspection requirements into deployable Kubernetes configuration, secrets, and Flux GitOps scaffolding, coordinating with broker teams and vendor support to clear blockers.
+  - Drive cost and capacity governance across production and non-production AWS GovCloud environments — proactively identifying and resolving infrastructure scaling blockers and eliminating idle workloads to keep platform spend aligned with actual usage.
+  - Diagnose and resolve identity and access failures spanning IAM, IRSA, Pod Identity, and Domino integrations, tracing root causes across interdependent platform components to minimize MTTR — and own troubleshooting and upgrade execution for the Domino pipeline.
+  - Monitor and improve Security Hub compliance posture across S3, Athena, EC2, Inspector, IAM, and DynamoDB, triaging remediations and separating team-owned fixes from Landing Zone-managed controls.
+  - Track and contribute to IATT, MFR, and ATO authorization packages, assembling and maintaining control evidence for a federal defense program.
+  - Lead Bedrock Mantle service development for GovCloud model inference — Terraform provisioning, provider/model/agent configuration, and operational handoffs — and pilot a boundary-authorized AI engineering workflow (OpenCode, agency-approved models) for IaC and documentation support.
+  - Lead technical discovery for air-gapped delivery and multi-account deployment patterns in a platform management POC, covering self-hosted cluster lifecycle and disconnected registry loading.
+  - Advocate for platform best practices, authoring onboarding and operating documentation for platform access, source control, and escalation paths to reduce ambiguity for future engineering work.
+  - Provide project management for cloud infrastructure work in a maturing AWS GovCloud environment, tracking dependencies, owners, and blockers while coordinating sequencing across cloud, Kubernetes, security, and vendor teams so prerequisites are visible before downstream deployment begins.
+- title: Raft, LLC | Reston, VA
+  subtitle: Senior Platform / DevSecOps Engineer
+  date: Jan 2024 – Nov 2025
+  description:
+  - Led, paired, and mentored on platform stories and tenant tickets for DoD ATO'd Big Bang environments supporting internal engineering teams and tenant workloads, with emphasis on secure automation, repeatable delivery, and developer-facing platform experience.
+  - Re-architected AMI workflows to AWS Image Builder, reducing build time from approximately 40 minutes to approximately 5 minutes while integrating automated OSCAP security scanning and remediation into the image lifecycle.
+  - Built an automated approval pipeline in GitLab CI for external images falling outside Iron Bank, letting tenants request security vetting through workflow variables; integrated vulnerability scanning, cybersecurity review routing, gated promotion to the internal registry, audit-friendly handoffs, and Outlook/Mattermost notifications.
+  - Modernized pipeline security tooling with SBOM-based dependency scanning, replacing legacy scanning methods and improving vulnerability detection accuracy; piloted token authentication for DAST in CI.
+  - Led rootless build migration from Kaniko to Buildah, improving security posture and reliability for complex multi-stage container builds.
+  - Designed Terraform module boundaries and enforced formatting, validation, and policy gates in GitLab CI to reduce drift, standardize AWS environment provisioning, and make infrastructure changes more reviewable.
+  - Deployed and operated a Prometheus, Grafana, and Loki observability stack for the platform, providing metrics, dashboards, and centralized logging to monitor platform health and support tenant troubleshooting.
+  - Delivered platform services and tenant workloads to Kubernetes through GitOps with FluxCD and ArgoCD on a Big Bang platform.
+  - Expanded platform support to Java (Maven), C# .NET, and PHP stacks, broadening tenant adoption; collaborated on an internal and tenant developer self-service portal.
+  - Reduced manual work for Cyber and Helpdesk teams by encapsulating the GitLab API for vulnerability management workflows.
+  - Restored a broken mono-repo build system under high visibility, debugging multi-project build failures and returning the internal toolchain to a usable state.
+- title: Charter Communications | Independent Consultant
+  subtitle: Configuration Management / Automation Consultant
+  date: Jan 2024 – Apr 2024
+  description:
+  - Translated legacy Chef configuration workflows into structured Ansible roles and playbooks for repeatable infrastructure operations.
+  - Developed reusable Ansible roles for host configuration, service-state management, and operational automation.
+  - Troubleshot variable precedence, task ordering, and idempotence regressions across active playbook execution paths.
+- title: Insight Direct | Chandler, AZ
+  subtitle: DevOps Engineer to SRE to Platform Lead
+  date: Jul 2018 – May 2023
+  description:
+  - Led the application development team's container and Kubernetes strategy from research through option analysis, decision framing, approval, and delivery.
+  - Built and operated bare-metal Kubernetes on owned hardware with kubeadm, owning cluster build and upgrade execution — the team's first production container platform.
+  - Advanced the platform to hybrid cloud with Terraform-provisioned staging, QA, and production EKS environments, delivering workloads with Helm.
+  - Built the team's first GitLab CI/CD merge-request pipelines and automated Kubernetes deployments, moving delivery from manual operations toward continuous delivery.
+  - Reduced deployment time from 30+ minutes to under 5 minutes through pipeline and system redesign.
+  - Deployed and operated the team's production monitoring stack (Prometheus, Grafana, AlertManager), providing metrics, dashboards, and alerting for platform health.
+  - Improved cloud cost profile by approximately 25% through migration strategy, rightsizing, and operational cleanup.
+  - Mentored developers and engineers through container adoption, deployment automation, Kubernetes operations, and troubleshooting practices.
+- title: Earlier
+  description:
+  - Full Stack Developer / DevOps & Product Consultant, Juniper Networks (2016 – 2018); Full Stack Developer / DevOps Engineer, Datalink (2013 – 2016); ETL Developer, DST (2012)

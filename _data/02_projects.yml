@@ -1,16 +1,14 @@
-subject: "ZaveStudios"
-short_name: "ZaveStudios"
+subject: Independent Platform Work
+short_name: Independent Work
 listing-order: 2
-intro: "ZaveStudios is where I turn my platform thinking into working infrastructure outside an employer environment. It is my internal developer platform sandbox: an opinionated platform architecture designed to make infrastructure predictable, composable, and easier to operate through bounded declarative contracts."
 contents:
-  - title: "[ZaveStudios](https://zavestudios.com)"
-    subtitle: "Independent platform practice"
-    description:
-      - "Designing and operating a production on-premises k3s platform running Big Bang (Flux) and ArgoCD, with Istio ingress, Kyverno admission policy, and TLS terminating at Cloudflare."
-      - "Building and refining a multi-workload reference platform where workload contracts declare intent and shared platform paths handle validation, build, promotion, runtime state, and governance."
-      - "Writing and maintaining the operating doctrine so repository boundaries, lifecycle rules, diagnostics, enforcement, and pull-request behavior are explicit instead of tribal."
-      - "Moving delivery mechanics into platform-owned workflows so workload repositories inherit the path instead of rebuilding it each time."
-      - "Treating tenant data boundaries, GitOps state, identity, and telemetry as part of the platform design, not cleanup work after deployment."
-      - "Using agent-assisted workflows for documentation, triage, code generation, and automation planning with reviewable human/agent attribution boundaries."
-      - "Operating the platform through real failures — Flux reconciliation ordering, Keycloak SSO drift and recovery, ArgoCD sync faults, Kyverno image-policy triage — and running its observability on Prometheus, Grafana, Loki, and Alloy."
-      - "Keeping the platform in [formation phase](/glossary/#formation-phase): clarifying the contract surface, tightening the operating model, and making the supported path easier to consume over time."
+- title: ZaveStudios — Systems-Focused Platform Engineering
+  subtitle: 'GitHub: github.com/zavestudios | Docs: zavestudios.com | Portfolio: xavierlopez.me'
+  description:
+  - Design and operate a production on-premises k3s platform running Big Bang (Flux) and ArgoCD, with Istio ingress, Kyverno admission policy, and TLS terminating at Cloudflare.
+  - Built a contract-driven platform reference implementation with 6 tenant workloads using Kubernetes, Helm, Kustomize, PostgreSQL, Redis, shared CI/CD workflows, and governed workload boundaries.
+  - Authored an eleven-document platform handbook covering architectural invariants, repository taxonomy, operating model, pull request workflow, contract schema, GitOps model, lifecycle model, diagnostics, and enforcement.
+  - Designed platform-owned GitHub Actions workflows to reduce tenant-defined CI/CD variance, centralize delivery mechanics, and make security and validation gates reusable across workloads.
+  - Operate the platform through real failures — Flux reconciliation ordering, Keycloak SSO drift and recovery, ArgoCD sync faults, and Kyverno image-policy triage — documenting each incident and what the evidence established.
+  - Run platform observability with Prometheus, Grafana, Loki, and Alloy, including alert routing verification across tenant namespaces.
+  - Implemented shared PostgreSQL tenant isolation using schema-level boundaries as a cost-efficient alternative to one database server per tenant, and built AI-assisted engineering workflows with reviewable human/agent attribution boundaries.

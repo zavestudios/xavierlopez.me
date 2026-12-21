@@ -1,17 +1,16 @@
 skills:
-  subject: "Technical Skills"
-  short_name: "Skills"
-  intro: "A practical view of the systems I work across, grouped by operating concern rather than vendor inventory."
+  subject: Core Competencies
+  short_name: Competencies
   contents:
-    - title: "Kubernetes Platform Operations"
-      description: "Kubernetes, EKS, k3s, bare-metal clusters, multi-cluster operations, Helm, Kustomize, FluxCD, ArgoCD, Big Bang, Istio, Kyverno admission policy, scheduling and scaling."
-    - title: "Software Delivery & Supply Chain"
-      description: "GitLab CI, GitHub Actions, reusable workflows, SBOM-based scanning, image signing, Iron Bank hardened images, Buildah, AWS Image Builder, OSCAP, gated promotion, registry management, air-gapped and disconnected delivery."
-    - title: "Cloud Infrastructure & Network Design"
-      description: "Terraform, Terragrunt, AWS, AWS GovCloud, VPC design, Transit Gateway, centralized inspection and DMZ VPCs, multi-account patterns, DNS, Cloudflare edge."
-    - title: "Security, Identity & Compliance"
-      description: "IAM, IRSA, EKS Pod Identity, OIDC federation, Keycloak SSO, secrets management, Security Hub, STIG and OSCAP remediation, CVE triage, ATO and IATT evidence."
-    - title: "Observability & Incident Response"
-      description: "Prometheus, Grafana, Loki, Alloy, AlertManager, OpenTelemetry/OTLP, distributed tracing, alert routing, failure attribution across layers."
-    - title: "Platform Architecture & Governance"
-      description: "Platform doctrine, architectural invariants, repository taxonomy, tenant boundaries and contracts, RFCs and PRDs, developer self-service, pull request and review workflow, AI-assisted engineering with attribution boundaries."
+  - title: Kubernetes Platform Operations
+    description: Kubernetes, EKS, k3s, bare-metal clusters, multi-cluster operations, Helm, Kustomize, FluxCD, ArgoCD, Big Bang, Istio, Kyverno admission policy, scheduling and scaling
+  - title: Software Delivery & Supply Chain
+    description: GitLab CI, GitHub Actions, reusable workflows, SBOM-based scanning, image signing, Iron Bank hardened images, Buildah, AWS Image Builder, OSCAP, gated promotion, registry management, air-gapped and disconnected delivery
+  - title: Cloud Infrastructure & Network Design
+    description: Terraform, Terragrunt, AWS, AWS GovCloud, VPC design, Transit Gateway, centralized inspection and DMZ VPCs, multi-account patterns, DNS, Cloudflare edge
+  - title: Security, Identity & Compliance
+    description: IAM, IRSA, EKS Pod Identity, OIDC federation, Keycloak SSO, secrets management, Security Hub, STIG and OSCAP remediation, CVE triage, ATO and IATT evidence
+  - title: Observability & Incident Response
+    description: Prometheus, Grafana, Loki, Alloy, AlertManager, OpenTelemetry/OTLP, distributed tracing, alert routing, failure attribution across layers
+  - title: Platform Architecture & Governance
+    description: platform doctrine, architectural invariants, repository taxonomy, tenant boundaries and contracts, RFCs and PRDs, developer self-service, pull request and review workflow, AI-assisted engineering with attribution boundaries
