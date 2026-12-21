@@ -12,7 +12,7 @@
       <header class="pdf-header">
         <div>
           <h1>{{ site.name }} | TS/SCI Clearance</h1>
-          <p class="pdf-title">Engineer: DevSecOps | Cloud | Platform</p>
+          <p class="pdf-title">Platform Engineer | Cloud | DevSecOps</p>
         </div>
         <ul class="pdf-contact">
           <li>{{ site.location }}</li>
@@ -62,7 +62,7 @@
       </section>
 
       {% assign projects = site.data['02_projects'] %}
-      <section class="pdf-section pdf-page-break">
+      <section class="pdf-section">
         <h2>{{ projects.subject }}</h2>
         {% if projects.intro %}{{ projects.intro | markdownify }}{% endif %}
         {% for entry in projects.contents %}
